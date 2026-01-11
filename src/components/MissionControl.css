@@ -1,0 +1,328 @@
+/* AEGIS SYSTEMS - ARCHITECTURAL ENFORCEMENT CSS */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap');
+
+.aegis-viewport-container {
+    position: fixed !important;
+    top: 20px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    z-index: 2147483647 !important;
+    /* Max Z-Index for dominance */
+    font-family: 'Inter', -apple-system, sans-serif !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+}
+
+.aegis-main-shell {
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1) !important;
+    color: #f8fafc !important;
+    user-select: none !important;
+}
+
+/* PILL STYLING */
+.is-pill {
+    background: rgba(10, 15, 25, 0.8) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 9999px !important;
+    padding: 12px 28px !important;
+    cursor: pointer !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.aegis-pill-content {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.aegis-icon-orb {
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 50% !important;
+    background: rgba(16, 185, 129, 0.2) !important;
+    border: 1px solid #10b981 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #10b981 !important;
+}
+
+.aegis-pill-title {
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: white !important;
+}
+
+.aegis-status-dot {
+    width: 8px !important;
+    height: 8px !important;
+    background: #10b981 !important;
+    border-radius: 50% !important;
+    margin-left: 8px !important;
+    box-shadow: 0 0 10px #10b981 !important;
+}
+
+/* PANEL STYLING */
+.is-expanded {
+    width: 420px !important;
+    background: #020617 !important;
+    /* Solid dark background to prevent bleed */
+    background: rgba(2, 6, 23, 0.98) !important;
+    backdrop-filter: blur(40px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 32px !important;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.9) !important;
+    overflow: hidden !important;
+}
+
+.aegis-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 24px 28px !important;
+}
+
+.aegis-brand {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+.aegis-brand-text {
+    display: flex !important;
+    flex-direction: column !important;
+}
+
+.aegis-brand-main {
+    font-weight: 900 !important;
+    font-size: 18px !important;
+    letter-spacing: 2px !important;
+    color: white !important;
+}
+
+.aegis-brand-sub {
+    font-size: 10px !important;
+    color: #94a3b8 !important;
+    letter-spacing: 4px !important;
+    font-weight: 700 !important;
+}
+
+.aegis-close-btn {
+    all: unset !important;
+    cursor: pointer !important;
+    width: 36px !important;
+    height: 36px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 50% !important;
+    color: #94a3b8 !important;
+    transition: background 0.2s !important;
+}
+
+.aegis-close-btn:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+}
+
+/* EMERALD PROGRESS */
+.aegis-power-cell-container {
+    padding: 0 28px 24px !important;
+}
+
+.aegis-power-cell {
+    height: 10px !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    position: relative !important;
+}
+
+.aegis-power-fill {
+    height: 100% !important;
+    background: linear-gradient(90deg, #059669, #10b981, #34d399) !important;
+    box-shadow: 0 0 15px #10b981 !important;
+    transition: width 1s ease-in-out !important;
+    position: relative !important;
+}
+
+.aegis-power-shimmer {
+    position: absolute !important;
+    inset: 0 !important;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent) !important;
+    transition: none !important;
+    animation: aegis-shimmer 2s infinite linear !important;
+}
+
+.aegis-power-markers {
+    display: flex !important;
+    justify-content: space-between !important;
+    margin-top: 10px !important;
+    font-size: 9px !important;
+    font-weight: 900 !important;
+    color: rgba(255, 255, 255, 0.3) !important;
+    letter-spacing: 1px !important;
+}
+
+/* NAV */
+.aegis-nav {
+    display: flex !important;
+    padding: 0 28px 20px !important;
+    gap: 10px !important;
+}
+
+.aegis-nav-item {
+    all: unset !important;
+    flex: 1 !important;
+    text-align: center !important;
+    padding: 12px !important;
+    border-radius: 12px !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    color: #94a3b8 !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    cursor: pointer !important;
+}
+
+.aegis-nav-item.is-active {
+    background: rgba(16, 185, 129, 0.15) !important;
+    color: #10b981 !important;
+    border: 1px solid rgba(16, 185, 129, 0.3) !important;
+}
+
+/* BODY CONTENT */
+.aegis-body {
+    max-height: 380px !important;
+    overflow-y: auto !important;
+    padding: 0 28px 28px !important;
+}
+
+.aegis-list-header {
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    color: #10b981 !important;
+    margin-bottom: 12px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+}
+
+.aegis-task-card {
+    background: rgba(255, 255, 255, 0.03) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 20px !important;
+    padding: 18px !important;
+    margin-bottom: 12px !important;
+    display: flex !important;
+    gap: 16px !important;
+}
+
+.aegis-task-card.is-done {
+    opacity: 0.5 !important;
+}
+
+.aegis-task-card.is-critical {
+    border-color: rgba(239, 68, 68, 0.3) !important;
+    background: rgba(239, 68, 68, 0.05) !important;
+}
+
+.aegis-task-title {
+    font-weight: 700 !important;
+    font-size: 15px !important;
+    color: white !important;
+}
+
+.aegis-task-desc {
+    font-size: 12px !important;
+    color: #94a3b8 !important;
+    margin-top: 4px !important;
+    line-height: 1.4 !important;
+}
+
+.aegis-task-meta {
+    margin-top: 12px !important;
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    color: #475569 !important;
+}
+
+.aegis-tag-red {
+    background: #ef4444 !important;
+    color: white !important;
+    font-size: 9px !important;
+    font-weight: 900 !important;
+    padding: 2px 8px !important;
+    border-radius: 4px !important;
+    margin-left: 10px !important;
+}
+
+/* FOOTER */
+.aegis-footer {
+    padding: 16px 28px !important;
+    background: rgba(0, 0, 0, 0.2) !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.aegis-footer-status {
+    font-size: 10px !important;
+    font-weight: 700 !important;
+    color: #475569 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.aegis-ping {
+    width: 6px !important;
+    height: 6px !important;
+    background: #10b981 !important;
+    border-radius: 50% !important;
+    animation: aegis-pulse 2s infinite !important;
+}
+
+@keyframes aegis-shimmer {
+    0% {
+        transform: translateX(-100%);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes aegis-pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.5);
+        opacity: 0.5;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* SCROLLBAR */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px !important;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 10px !important;
+}
